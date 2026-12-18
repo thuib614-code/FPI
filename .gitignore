@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.kotlin/
+*.keystore
+!debug.keystore
+
+# Cle de signature (secrete)
+keystore/
+# APK generes
+apk/*.apk
+*.jks

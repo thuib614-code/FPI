@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Rond central stylisé -->
+    <path android:strokeColor="#2235A85B" android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+    <!-- F -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,39 H43 V44 H35 V51 H41 V56 H35 V69 H30 Z" />
+    <!-- P -->
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M46,39 H55 A7.5,7.5 0 0,1 55,54 H51 V69 H46 Z M51,44 V49 H54.5 A2.5,2.5 0 0,0 54.5,44 Z" />
+    <!-- I -->
+    <path android:fillColor="#FFFFFF" android:pathData="M64,39 H69 V69 H64 Z" />
+    <!-- Ligne gazon -->
+    <path android:fillColor="#35A85B" android:pathData="M30,73 H78 V76.5 H30 Z" />
+    <path android:fillColor="#C9F0D5" android:pathData="M73,39 H78 V44 H73 Z" />
+</vector>

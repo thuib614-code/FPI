@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FPI</string>
+    <string name="notif_channel_name">Rappels FPI</string>
+    <string name="notif_channel_desc">Objectifs, séances, récupération, hydratation et bilans de progression</string>
+</resources>

@@ -1,0 +1,19 @@
+﻿FPI - Football Performance Intelligence
+Version 1.0.0
+
+INSTALLATION SUR UN TELEPHONE ANDROID (Android 8 ou plus)
+
+1. Envoyer le fichier FPI-1.0.0.apk sur le telephone
+   (WhatsApp, e-mail, Google Drive, cable USB...).
+2. Sur le telephone, ouvrir le fichier telecharge.
+3. Android demande d'autoriser "l'installation d'applications inconnues"
+   pour l'application utilisee pour ouvrir le fichier (WhatsApp, Fichiers, Chrome...) :
+   appuyer sur "Parametres", activer l'autorisation, puis revenir en arriere.
+4. Appuyer sur "Installer".
+5. Si Google Play Protect affiche un avertissement ("application inconnue"),
+   appuyer sur "Plus de details" puis "Installer quand meme".
+   C'est normal pour une application qui ne vient pas du Play Store.
+
+L'application fonctionne entierement hors connexion : aucune donnee
+ne quitte le telephone. Toutes les statistiques sont simulees ou saisies
+a la main (aucun GPS, aucune camera, aucun capteur).

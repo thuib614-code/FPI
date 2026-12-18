@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fpi_deep">#123D2B</color>
+    <color name="fpi_light_bg">#F3F6F4</color>
+    <color name="ic_launcher_background">#123D2B</color>
+
+    <style name="Theme.FPI" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/fpi_deep</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
